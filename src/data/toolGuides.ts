@@ -91,7 +91,7 @@ export const TOOL_GUIDES: ToolGuide[] = [
     notes: [
       "Page numbers start at 1 and must stay within the document. A range such as `5-2` is not valid.",
       "Extracting selected pages creates one PDF; separating every page creates many PDFs.",
-      "The ZIP button always downloads a ZIP, even when only one file was created. Use the individual download buttons if you want a single PDF directly.",
+      "When only one file is created, the button downloads that PDF directly instead of a ZIP.",
     ],
   },
   {
