@@ -1,0 +1,158 @@
+/* Content-page typography for the .prose-niyas wrapper (informational, legal and tutorial pages). */
+
+.prose-niyas {
+  font-size: 0.975rem;
+  line-height: 1.75;
+  color: #475569;
+}
+.dark .prose-niyas {
+  color: #cbd5e1;
+}
+.prose-niyas h2 {
+  margin-top: 2.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.5rem;
+  line-height: 1.25;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+.dark .prose-niyas h2 {
+  color: #ffffff;
+}
+.prose-niyas h3 {
+  margin-top: 1.75rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+  line-height: 1.35;
+  font-weight: 700;
+  color: #1e293b;
+}
+.dark .prose-niyas h3 {
+  color: #e2e8f0;
+}
+.prose-niyas > h2:first-child,
+.prose-niyas > h3:first-child {
+  margin-top: 0;
+}
+.prose-niyas p {
+  margin-top: 0.75rem;
+}
+.prose-niyas ul,
+.prose-niyas ol {
+  margin-top: 0.75rem;
+  padding-left: 1.35rem;
+}
+.prose-niyas ul {
+  list-style: disc;
+}
+.prose-niyas ol {
+  list-style: decimal;
+}
+.prose-niyas li {
+  margin-top: 0.4rem;
+}
+.prose-niyas li::marker {
+  color: #8b5cf6;
+}
+.prose-niyas a {
+  color: #7c3aed;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(124, 58, 237, 0.4);
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+.prose-niyas a:hover {
+  color: #6d28d9;
+  text-decoration-color: currentColor;
+}
+.dark .prose-niyas a {
+  color: #c4b5fd;
+  text-decoration-color: rgba(196, 181, 253, 0.45);
+}
+.dark .prose-niyas a:hover {
+  color: #ddd6fe;
+}
+.prose-niyas strong {
+  font-weight: 700;
+  color: #0f172a;
+}
+.dark .prose-niyas strong {
+  color: #ffffff;
+}
+.prose-niyas table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+.prose-niyas th,
+.prose-niyas td {
+  border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+  padding: 0.7rem 0.85rem;
+  text-align: left;
+  vertical-align: top;
+}
+.prose-niyas thead th {
+  background: rgba(139, 92, 246, 0.1);
+  color: #0f172a;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.dark .prose-niyas thead th {
+  background: rgba(139, 92, 246, 0.16);
+  color: #ffffff;
+}
+.prose-niyas tbody tr:last-child td {
+  border-bottom: none;
+}
+.prose-niyas code {
+  border-radius: 0.4rem;
+  background: rgba(139, 92, 246, 0.12);
+  padding: 0.1rem 0.35rem;
+  font-size: 0.85em;
+  font-weight: 600;
+  color: #6d28d9;
+}
+.dark .prose-niyas code {
+  background: rgba(139, 92, 246, 0.2);
+  color: #ddd6fe;
+}
+.prose-niyas h4 {
+  margin-top: 1.25rem;
+  margin-bottom: 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: #334155;
+}
+.dark .prose-niyas h4 {
+  color: #cbd5e1;
+}
+
+/* Opt-outs: links that should look like UI elements (cards, buttons) instead of inline text links. */
+.prose-niyas a.plain-link,
+.prose-niyas a.plain-link:hover {
+  text-decoration: none;
+  color: inherit;
+}
+.prose-niyas a.cta-link,
+.prose-niyas a.cta-link:hover {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+/* Numbered step lists render their own badges, so the default list markers are removed. */
+.prose-niyas ol.step-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 1rem;
+}
+.prose-niyas ol.step-list > li {
+  margin-top: 0.75rem;
+}
+.prose-niyas ol.step-list > li:first-child {
+  margin-top: 0;
+}
