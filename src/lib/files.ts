@@ -11,7 +11,13 @@ export function formatBytes(bytes: number): string {
 }
 
 export function baseName(name: string): string {
-  return name.replace(/\.[^.]+$/, "").replace(/[^\w\- ]+/g, "").trim() || "file";
+  return (
+    name
+      .replace(/\.[^.]+$/, "")
+      .replace(/[^\w\- ]+/g, "")
+      .replace(/^niyas[-_ ]*/i, "")
+      .trim() || "file"
+  );
 }
 
 export function downloadBlob(blob: Blob, filename: string) {
@@ -29,6 +35,11 @@ export async function downloadZip(
   files: { name: string; blob: Blob }[],
   zipName: string
 ): Promise<Blob> {
+  // A single file does not need a ZIP: download it directly.
+  if (files.length === 1) {
+    downloadBlob(files[0].blob, files[0].name);
+    return files[0].blob;
+  }
   const zip = new JSZip();
   const used = new Map<string, number>();
   for (const f of files) {
