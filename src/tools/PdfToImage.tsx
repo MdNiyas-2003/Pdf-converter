@@ -281,7 +281,7 @@ export default function PdfToImage({ onBack }: { onBack: () => void }) {
                 subtitle={`${results.length} image${results.length === 1 ? "" : "s"} ready — ${formatBytes(results.reduce((s, r) => s + r.size, 0))} total.`}
                 onDownload={downloadAllZip}
                 onStartAgain={reset}
-                downloadLabel="Download ZIP"
+                downloadLabel={results.length > 1 ? "Download ZIP" : "Download"}
               />
               <div className="glass rounded-3xl p-5 sm:p-6">
                 <SectionLabel>Converted images</SectionLabel>
